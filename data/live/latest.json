@@ -1,32 +1,169 @@
 {
-  "account": null,
+  "account": {
+    "cash": 5384.63,
+    "equity": 264400.19
+  },
   "api_calls": [
     {
-      "at": "2026-12-16T22:18:46.112370+00:00",
-      "elapsed_ms": 214.36631800000328,
+      "at": "2026-12-17T19:16:14.338288+00:00",
+      "elapsed_ms": 202.5442609999999,
       "method": "GET",
       "path": "/v2/clock",
       "status": 200
+    },
+    {
+      "at": "2026-12-17T19:16:16.869551+00:00",
+      "elapsed_ms": 100.15619299999656,
+      "method": "GET",
+      "path": "/v2/account",
+      "status": 200
+    },
+    {
+      "at": "2026-12-17T19:16:16.941490+00:00",
+      "elapsed_ms": 71.5706200000028,
+      "method": "GET",
+      "path": "/v2/positions",
+      "status": 200
+    },
+    {
+      "at": "2026-12-17T19:16:17.161339+00:00",
+      "elapsed_ms": 219.0538360000005,
+      "method": "POST",
+      "path": "/v2/orders",
+      "status": 200
+    },
+    {
+      "at": "2026-12-17T19:16:17.231948+00:00",
+      "elapsed_ms": 70.26840900000053,
+      "method": "POST",
+      "path": "/v2/orders",
+      "status": 200
+    },
+    {
+      "at": "2026-12-17T19:16:19.302745+00:00",
+      "elapsed_ms": 70.26063899999713,
+      "method": "GET",
+      "path": "/v2/orders/72285653-b28c-4ff4-bab2-82aa956d0751",
+      "status": 200
+    },
+    {
+      "at": "2026-12-17T19:16:21.375863+00:00",
+      "elapsed_ms": 72.56276700000086,
+      "method": "GET",
+      "path": "/v2/orders/72285653-b28c-4ff4-bab2-82aa956d0751",
+      "status": 200
+    },
+    {
+      "at": "2026-12-17T19:16:23.584434+00:00",
+      "elapsed_ms": 208.03119199999998,
+      "method": "GET",
+      "path": "/v2/orders/30533e65-8898-419a-9ef4-9ab76c262f6b",
+      "status": 200
+    },
+    {
+      "at": "2026-12-17T19:16:23.671759+00:00",
+      "elapsed_ms": 86.98969200000306,
+      "method": "POST",
+      "path": "/v2/orders",
+      "status": 200
+    },
+    {
+      "at": "2026-12-17T19:16:23.747196+00:00",
+      "elapsed_ms": 74.85316500000039,
+      "method": "POST",
+      "path": "/v2/orders",
+      "status": 403
     }
   ],
-  "decision": null,
+  "decision": {
+    "checks": [
+      {
+        "gap": 0.0008745800628933154,
+        "left": "AGG",
+        "left_return": 0.010072511895043323,
+        "lookback": 60,
+        "passed": true,
+        "right": "BIL",
+        "right_return": 0.009197931832150008,
+        "rule": 1
+      }
+    ],
+    "date": "2026-12-16",
+    "regime": "risk_on",
+    "rsi": {
+      "SOXL": 45.449545915637984,
+      "TECL": 40.86465648185726,
+      "TQQQ": 42.51717275377362,
+      "UPRO": 32.58506289578982
+    },
+    "weights": {
+      "TECL": 0.5,
+      "UPRO": 0.5
+    }
+  },
   "dry_run": false,
-  "error": null,
-  "finished_at": "2026-12-16T22:18:46.112712+00:00",
+  "error": "algo_trading.alpaca.AlpacaError: POST /v2/orders -> 403: {\"buying_power\":\"113459.17\",\"code\":40310000,\"cost_basis\":\"142407.15\",\"message\":\"insufficient buying power\"}",
+  "finished_at": "2026-12-17T19:16:23.747664+00:00",
   "orders": [],
-  "positions": {},
-  "started_at": "2026-12-16T22:18:45.897621+00:00",
-  "status": "skipped",
+  "positions": {
+    "QID": {
+      "market_value": 128463.81,
+      "qty": 2073.0
+    },
+    "UUP": {
+      "market_value": 130551.75,
+      "qty": 4298.0
+    }
+  },
+  "started_at": "2026-12-17T19:16:14.135472+00:00",
+  "status": "failed",
   "steps": [
     {
       "detail": {
-        "is_open": false,
-        "next_open": "2026-12-17T09:30:00-05:00"
+        "is_open": true,
+        "next_open": "2026-12-18T09:30:00-05:00"
       },
-      "ms": 215.03161700002238,
+      "ms": 203.02550999999625,
       "name": "check_clock",
-      "status": "skipped"
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "last_bar": "2026-12-16",
+        "tickers": 15
+      },
+      "ms": 2430.0767270000065,
+      "name": "fetch_bars",
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "regime": "risk_on",
+        "weights": {
+          "TECL": 0.5,
+          "UPRO": 0.5
+        }
+      },
+      "ms": 0.4904850000002625,
+      "name": "decide",
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "drift": 1.9796345456483975,
+        "orders_needed": 4
+      },
+      "ms": 172.951678000004,
+      "name": "reconcile",
+      "status": "ok"
+    },
+    {
+      "detail": {},
+      "ms": 6805.318590999996,
+      "name": "submit_orders",
+      "status": "failed"
     }
   ],
-  "trading_day": "2026-12-16"
+  "trading_day": "2026-12-17"
 }
