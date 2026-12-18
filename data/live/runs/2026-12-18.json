@@ -1,0 +1,137 @@
+{
+  "account": {
+    "cash": 113469.9,
+    "equity": 272294.29
+  },
+  "api_calls": [
+    {
+      "at": "2026-12-18T19:13:36.538752+00:00",
+      "elapsed_ms": 219.00156000000237,
+      "method": "GET",
+      "path": "/v2/clock",
+      "status": 200
+    },
+    {
+      "at": "2026-12-18T19:13:39.209520+00:00",
+      "elapsed_ms": 103.30007900000027,
+      "method": "GET",
+      "path": "/v2/account",
+      "status": 200
+    },
+    {
+      "at": "2026-12-18T19:13:39.338139+00:00",
+      "elapsed_ms": 128.23003300000124,
+      "method": "GET",
+      "path": "/v2/positions",
+      "status": 200
+    },
+    {
+      "at": "2026-12-18T19:13:39.427355+00:00",
+      "elapsed_ms": 88.44245499999914,
+      "method": "POST",
+      "path": "/v2/orders",
+      "status": 200
+    },
+    {
+      "at": "2026-12-18T19:13:41.539460+00:00",
+      "elapsed_ms": 111.54411799999764,
+      "method": "GET",
+      "path": "/v2/orders/1278f575-1de6-40b3-9db1-5bcd09e64808",
+      "status": 200
+    },
+    {
+      "at": "2026-12-18T19:13:41.611813+00:00",
+      "elapsed_ms": 71.99074100000047,
+      "method": "POST",
+      "path": "/v2/orders",
+      "status": 403
+    }
+  ],
+  "decision": {
+    "checks": [
+      {
+        "gap": 0.005962143513194018,
+        "left": "AGG",
+        "left_return": 0.014939761528909745,
+        "lookback": 60,
+        "passed": true,
+        "right": "BIL",
+        "right_return": 0.008977618015715727,
+        "rule": 1
+      }
+    ],
+    "date": "2026-12-17",
+    "regime": "risk_on",
+    "rsi": {
+      "SOXL": 55.093831881599705,
+      "TECL": 52.370635109604756,
+      "TQQQ": 55.05105828444285,
+      "UPRO": 48.462729640644206
+    },
+    "weights": {
+      "TECL": 0.5,
+      "UPRO": 0.5
+    }
+  },
+  "dry_run": false,
+  "error": "algo_trading.alpaca.AlpacaError: POST /v2/orders -> 403: {\"buying_power\":\"132122.31\",\"code\":40310000,\"cost_basis\":\"139942.41\",\"message\":\"insufficient buying power\"}",
+  "finished_at": "2026-12-18T19:13:41.612268+00:00",
+  "orders": [],
+  "positions": {
+    "TECL": {
+      "market_value": 158824.39,
+      "qty": 1609.0
+    }
+  },
+  "started_at": "2026-12-18T19:13:36.319384+00:00",
+  "status": "failed",
+  "steps": [
+    {
+      "detail": {
+        "is_open": true,
+        "next_open": "2026-12-21T09:30:00-05:00"
+      },
+      "ms": 219.56801299999995,
+      "name": "check_clock",
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "last_bar": "2026-12-17",
+        "tickers": 15
+      },
+      "ms": 2566.580345000002,
+      "name": "fetch_bars",
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "regime": "risk_on",
+        "weights": {
+          "TECL": 0.5,
+          "UPRO": 0.5
+        }
+      },
+      "ms": 0.3858660000020109,
+      "name": "decide",
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "drift": 0.5832821173003665,
+        "orders_needed": 2
+      },
+      "ms": 232.75662300000022,
+      "name": "reconcile",
+      "status": "ok"
+    },
+    {
+      "detail": {},
+      "ms": 2273.2849819999997,
+      "name": "submit_orders",
+      "status": "failed"
+    }
+  ],
+  "trading_day": "2026-12-18"
+}
