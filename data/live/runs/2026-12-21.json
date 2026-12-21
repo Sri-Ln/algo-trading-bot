@@ -1,0 +1,32 @@
+{
+  "account": null,
+  "api_calls": [
+    {
+      "at": "2026-12-21T22:12:11.895246+00:00",
+      "elapsed_ms": 56.73068299999784,
+      "method": "GET",
+      "path": "/v2/clock",
+      "status": 200
+    }
+  ],
+  "decision": null,
+  "dry_run": false,
+  "error": null,
+  "finished_at": "2026-12-21T22:12:11.895481+00:00",
+  "orders": [],
+  "positions": {},
+  "started_at": "2026-12-21T22:12:11.838231+00:00",
+  "status": "skipped",
+  "steps": [
+    {
+      "detail": {
+        "is_open": false,
+        "next_open": "2026-12-22T09:30:00-05:00"
+      },
+      "ms": 57.21748100000923,
+      "name": "check_clock",
+      "status": "skipped"
+    }
+  ],
+  "trading_day": "2026-12-21"
+}
