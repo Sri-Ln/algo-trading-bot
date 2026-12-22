@@ -1,32 +1,199 @@
 {
-  "account": null,
+  "account": {
+    "cash": 132121.91,
+    "equity": 264252.91
+  },
   "api_calls": [
     {
-      "at": "2026-12-21T22:12:11.895246+00:00",
-      "elapsed_ms": 56.73068299999784,
+      "at": "2026-12-22T20:30:42.154297+00:00",
+      "elapsed_ms": 209.13636000000224,
       "method": "GET",
       "path": "/v2/clock",
       "status": 200
+    },
+    {
+      "at": "2026-12-22T20:30:44.675157+00:00",
+      "elapsed_ms": 100.70329600000605,
+      "method": "GET",
+      "path": "/v2/account",
+      "status": 200
+    },
+    {
+      "at": "2026-12-22T20:30:44.752969+00:00",
+      "elapsed_ms": 77.43034499999624,
+      "method": "GET",
+      "path": "/v2/positions",
+      "status": 200
+    },
+    {
+      "at": "2026-12-22T20:30:44.853948+00:00",
+      "elapsed_ms": 100.19625999998993,
+      "method": "POST",
+      "path": "/v2/orders",
+      "status": 200
+    },
+    {
+      "at": "2026-12-22T20:30:47.058852+00:00",
+      "elapsed_ms": 204.34834499999965,
+      "method": "GET",
+      "path": "/v2/orders/6262b0a1-fdb7-4959-9068-f7b3bf646d0f",
+      "status": 200
+    },
+    {
+      "at": "2026-12-22T20:30:49.305181+00:00",
+      "elapsed_ms": 245.76112200000466,
+      "method": "GET",
+      "path": "/v2/orders/6262b0a1-fdb7-4959-9068-f7b3bf646d0f",
+      "status": 200
+    },
+    {
+      "at": "2026-12-22T20:30:49.422011+00:00",
+      "elapsed_ms": 116.4761010000035,
+      "method": "POST",
+      "path": "/v2/orders",
+      "status": 200
+    },
+    {
+      "at": "2026-12-22T20:30:49.781996+00:00",
+      "elapsed_ms": 359.6555419999987,
+      "method": "POST",
+      "path": "/v2/orders",
+      "status": 200
+    },
+    {
+      "at": "2026-12-22T20:30:51.953863+00:00",
+      "elapsed_ms": 171.3348369999892,
+      "method": "GET",
+      "path": "/v2/orders/1fe93eb0-328e-4ead-afba-2bff260d8936",
+      "status": 200
+    },
+    {
+      "at": "2026-12-22T20:30:54.063271+00:00",
+      "elapsed_ms": 108.65463800000441,
+      "method": "GET",
+      "path": "/v2/orders/80128161-128a-459c-b225-8d0e5b533b54",
+      "status": 200
     }
   ],
-  "decision": null,
+  "decision": {
+    "checks": [
+      {
+        "gap": 0.007676984890000238,
+        "left": "AGG",
+        "left_return": 0.016764898952068785,
+        "lookback": 60,
+        "passed": true,
+        "right": "BIL",
+        "right_return": 0.009087914062068547,
+        "rule": 1
+      }
+    ],
+    "date": "2026-12-21",
+    "regime": "risk_on",
+    "rsi": {
+      "SOXL": 53.93550276767568,
+      "TECL": 56.59985361430346,
+      "TQQQ": 59.45142804689054,
+      "UPRO": 56.48330353992077
+    },
+    "weights": {
+      "SOXL": 0.5,
+      "UPRO": 0.5
+    }
+  },
   "dry_run": false,
   "error": null,
-  "finished_at": "2026-12-21T22:12:11.895481+00:00",
-  "orders": [],
-  "positions": {},
-  "started_at": "2026-12-21T22:12:11.838231+00:00",
-  "status": "skipped",
+  "finished_at": "2026-12-22T20:30:54.063584+00:00",
+  "orders": [
+    {
+      "client_order_id": "at-2026-12-22-TECL-sell",
+      "filled_avg_price": 92.96,
+      "filled_qty": 1420,
+      "order_id": "6262b0a1-fdb7-4959-9068-f7b3bf646d0f",
+      "qty": 1420,
+      "side": "sell",
+      "status": "filled",
+      "symbol": "TECL"
+    },
+    {
+      "client_order_id": "at-2026-12-22-SOXL-buy",
+      "filled_avg_price": 37.67,
+      "filled_qty": 2956,
+      "order_id": "1fe93eb0-328e-4ead-afba-2bff260d8936",
+      "qty": 2956,
+      "side": "buy",
+      "status": "filled",
+      "symbol": "SOXL"
+    },
+    {
+      "client_order_id": "at-2026-12-22-UPRO-buy",
+      "filled_avg_price": 121.292074,
+      "filled_qty": 1061,
+      "order_id": "80128161-128a-459c-b225-8d0e5b533b54",
+      "qty": 1061,
+      "side": "buy",
+      "status": "filled",
+      "symbol": "UPRO"
+    }
+  ],
+  "positions": {
+    "TECL": {
+      "market_value": 132131.0,
+      "qty": 1420.0
+    }
+  },
+  "started_at": "2026-12-22T20:30:41.944850+00:00",
+  "status": "ok",
   "steps": [
     {
       "detail": {
-        "is_open": false,
-        "next_open": "2026-12-22T09:30:00-05:00"
+        "is_open": true,
+        "next_open": "2026-12-23T09:30:00-05:00"
       },
-      "ms": 57.21748100000923,
+      "ms": 209.6470789999998,
       "name": "check_clock",
-      "status": "skipped"
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "attempts": 1,
+        "last_bar": "2026-12-21",
+        "tickers": 15
+      },
+      "ms": 2419.1523629999947,
+      "name": "fetch_bars",
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "regime": "risk_on",
+        "weights": {
+          "SOXL": 0.5,
+          "UPRO": 0.5
+        }
+      },
+      "ms": 0.4846100000008846,
+      "name": "decide",
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "drift": 1.5000171994321652,
+        "orders_needed": 3
+      },
+      "ms": 179.36831800000164,
+      "name": "reconcile",
+      "status": "ok"
+    },
+    {
+      "detail": {
+        "filled": 3,
+        "placed": 3
+      },
+      "ms": 9309.887585999988,
+      "name": "submit_orders",
+      "status": "ok"
     }
   ],
-  "trading_day": "2026-12-21"
+  "trading_day": "2026-12-22"
 }
