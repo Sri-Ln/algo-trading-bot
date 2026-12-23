@@ -1,86 +1,72 @@
 {
   "account": {
-    "cash": 132121.91,
-    "equity": 264252.91
+    "cash": 24078.96,
+    "equity": 270501.08
   },
   "api_calls": [
     {
-      "at": "2026-12-22T20:30:42.154297+00:00",
-      "elapsed_ms": 209.13636000000224,
+      "at": "2026-12-23T20:08:58.649220+00:00",
+      "elapsed_ms": 213.70737300003384,
       "method": "GET",
       "path": "/v2/clock",
       "status": 200
     },
     {
-      "at": "2026-12-22T20:30:44.675157+00:00",
-      "elapsed_ms": 100.70329600000605,
+      "at": "2026-12-23T20:09:01.145658+00:00",
+      "elapsed_ms": 146.9281280000132,
       "method": "GET",
       "path": "/v2/account",
       "status": 200
     },
     {
-      "at": "2026-12-22T20:30:44.752969+00:00",
-      "elapsed_ms": 77.43034499999624,
+      "at": "2026-12-23T20:09:01.230337+00:00",
+      "elapsed_ms": 84.26895799999556,
       "method": "GET",
       "path": "/v2/positions",
       "status": 200
     },
     {
-      "at": "2026-12-22T20:30:44.853948+00:00",
-      "elapsed_ms": 100.19625999998993,
+      "at": "2026-12-23T20:09:01.319725+00:00",
+      "elapsed_ms": 88.56198099999801,
       "method": "POST",
       "path": "/v2/orders",
       "status": 200
     },
     {
-      "at": "2026-12-22T20:30:47.058852+00:00",
-      "elapsed_ms": 204.34834499999965,
-      "method": "GET",
-      "path": "/v2/orders/6262b0a1-fdb7-4959-9068-f7b3bf646d0f",
-      "status": 200
-    },
-    {
-      "at": "2026-12-22T20:30:49.305181+00:00",
-      "elapsed_ms": 245.76112200000466,
-      "method": "GET",
-      "path": "/v2/orders/6262b0a1-fdb7-4959-9068-f7b3bf646d0f",
-      "status": 200
-    },
-    {
-      "at": "2026-12-22T20:30:49.422011+00:00",
-      "elapsed_ms": 116.4761010000035,
+      "at": "2026-12-23T20:09:01.457420+00:00",
+      "elapsed_ms": 137.3355110000034,
       "method": "POST",
       "path": "/v2/orders",
       "status": 200
     },
     {
-      "at": "2026-12-22T20:30:49.781996+00:00",
-      "elapsed_ms": 359.6555419999987,
-      "method": "POST",
-      "path": "/v2/orders",
+      "at": "2026-12-23T20:09:03.625985+00:00",
+      "elapsed_ms": 167.99462999995285,
+      "method": "GET",
+      "path": "/v2/orders/db207f60-3d2b-454b-9414-d782e92cac0d",
       "status": 200
     },
     {
-      "at": "2026-12-22T20:30:51.953863+00:00",
-      "elapsed_ms": 171.3348369999892,
+      "at": "2026-12-23T20:09:05.715956+00:00",
+      "elapsed_ms": 89.43247100000917,
       "method": "GET",
-      "path": "/v2/orders/1fe93eb0-328e-4ead-afba-2bff260d8936",
+      "path": "/v2/orders/4bca2f28-09ef-44b3-8011-13e4662d95d7",
       "status": 200
     },
     {
-      "at": "2026-12-22T20:30:54.063271+00:00",
-      "elapsed_ms": 108.65463800000441,
+      "at": "2026-12-23T20:09:07.897373+00:00",
+      "elapsed_ms": 180.9664689999977,
       "method": "GET",
-      "path": "/v2/orders/80128161-128a-459c-b225-8d0e5b533b54",
+      "path": "/v2/orders/4bca2f28-09ef-44b3-8011-13e4662d95d7",
       "status": 200
     }
   ],
   "decision": {
     "checks": [
       {
-        "gap": 0.007676984890000238,
+        "gap": 0.007677067627348322,
         "left": "AGG",
-        "left_return": 0.016764898952068785,
+        "left_return": 0.01676498168941687,
         "lookback": 60,
         "passed": true,
         "right": "BIL",
@@ -92,9 +78,9 @@
     "regime": "risk_on",
     "rsi": {
       "SOXL": 53.93550276767568,
-      "TECL": 56.59985361430346,
-      "TQQQ": 59.45142804689054,
-      "UPRO": 56.48330353992077
+      "TECL": 56.59985361619444,
+      "TQQQ": 59.451428046897675,
+      "UPRO": 56.483303539915255
     },
     "weights": {
       "SOXL": 0.5,
@@ -103,54 +89,48 @@
   },
   "dry_run": false,
   "error": null,
-  "finished_at": "2026-12-22T20:30:54.063584+00:00",
+  "finished_at": "2026-12-23T20:09:07.897687+00:00",
   "orders": [
     {
-      "client_order_id": "at-2026-12-22-TECL-sell",
-      "filled_avg_price": 92.96,
-      "filled_qty": 1420,
-      "order_id": "6262b0a1-fdb7-4959-9068-f7b3bf646d0f",
-      "qty": 1420,
-      "side": "sell",
-      "status": "filled",
-      "symbol": "TECL"
-    },
-    {
-      "client_order_id": "at-2026-12-22-SOXL-buy",
-      "filled_avg_price": 37.67,
-      "filled_qty": 2956,
-      "order_id": "1fe93eb0-328e-4ead-afba-2bff260d8936",
-      "qty": 2956,
+      "client_order_id": "at-2026-12-23-SOXL-buy",
+      "filled_avg_price": 39.11,
+      "filled_qty": 70,
+      "order_id": "db207f60-3d2b-454b-9414-d782e92cac0d",
+      "qty": 70,
       "side": "buy",
       "status": "filled",
       "symbol": "SOXL"
     },
     {
-      "client_order_id": "at-2026-12-22-UPRO-buy",
-      "filled_avg_price": 121.292074,
-      "filled_qty": 1061,
-      "order_id": "80128161-128a-459c-b225-8d0e5b533b54",
-      "qty": 1061,
+      "client_order_id": "at-2026-12-23-UPRO-buy",
+      "filled_avg_price": 123.320399,
+      "filled_qty": 25,
+      "order_id": "4bca2f28-09ef-44b3-8011-13e4662d95d7",
+      "qty": 25,
       "side": "buy",
       "status": "filled",
       "symbol": "UPRO"
     }
   ],
   "positions": {
-    "TECL": {
-      "market_value": 132131.0,
-      "qty": 1420.0
+    "SOXL": {
+      "market_value": 115579.6,
+      "qty": 2956.0
+    },
+    "UPRO": {
+      "market_value": 130842.52,
+      "qty": 1061.0
     }
   },
-  "started_at": "2026-12-22T20:30:41.944850+00:00",
+  "started_at": "2026-12-23T20:08:58.435228+00:00",
   "status": "ok",
   "steps": [
     {
       "detail": {
         "is_open": true,
-        "next_open": "2026-12-23T09:30:00-05:00"
+        "next_open": "2026-12-24T09:30:00-05:00"
       },
-      "ms": 209.6470789999998,
+      "ms": 214.21387399999503,
       "name": "check_clock",
       "status": "ok"
     },
@@ -160,7 +140,7 @@
         "last_bar": "2026-12-21",
         "tickers": 15
       },
-      "ms": 2419.1523629999947,
+      "ms": 2348.444523000012,
       "name": "fetch_bars",
       "status": "ok"
     },
@@ -172,28 +152,28 @@
           "UPRO": 0.5
         }
       },
-      "ms": 0.4846100000008846,
+      "ms": 0.518220999992991,
       "name": "decide",
       "status": "ok"
     },
     {
       "detail": {
-        "drift": 1.5000171994321652,
-        "orders_needed": 3
+        "drift": 0.08901613257884222,
+        "orders_needed": 2
       },
-      "ms": 179.36831800000164,
+      "ms": 232.5142729999925,
       "name": "reconcile",
       "status": "ok"
     },
     {
       "detail": {
-        "filled": 3,
-        "placed": 3
+        "filled": 2,
+        "placed": 2
       },
-      "ms": 9309.887585999988,
+      "ms": 6666.581697000027,
       "name": "submit_orders",
       "status": "ok"
     }
   ],
-  "trading_day": "2026-12-22"
+  "trading_day": "2026-12-23"
 }
